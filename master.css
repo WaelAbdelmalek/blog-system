@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container {
+  width: 400px;
+  padding: 20px;
+  margin: 0 auto;
+  background-color: rgb(129, 142, 142);
+  position: relative;
+}
+.inputs .row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.inputs .row .inp-title:focus,
+.inp-blog:focus {
+  outline: none;
+}
+.inputs .row .inp-title,
+.inp-blog {
+  width: 80%;
+  border: none;
+  border-radius: 12px;
+  padding: 5px 15px;
+}
+.inputs .row .submit,
+.search {
+  margin-left: 10px;
+  background-color: chocolate;
+  padding: 5px 15px;
+  border-radius: 12px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.inputs .row .submit:hover,
+.search:hover {
+  background-color: rgb(227, 145, 86);
+}
+
+.main {
+  margin-top: 20px;
+  background-color: rgb(129, 142, 142);
+  border-radius: 8px;
+  padding-bottom: 20px;
+}
+.main .container-blog {
+  margin-bottom: 10px;
+  padding: 15px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(78 79 71);
+  border-radius: 8px;
+  color: rgb(197, 194, 194);
+}
+.main .blog .text {
+  margin-left: 5px;
+}
+.main .title {
+  display: block;
+  margin-bottom: 5px;
+  color: rgb(240, 190, 120);
+  font-weight: bold;
+}
+
+.btns .edit:hover,
+.delete:hover {
+  background-color: rgb(227, 145, 86);
+}
+.btns .edit,
+.delete {
+  transition: 0.3s;
+  padding: 5px 15px;
+  margin-left: 5px;
+  display: flex;
+  border-radius: 12px;
+  align-items: center;
+  justify-content: center;
+  background-color: chocolate;
+  color: white;
+  cursor: pointer;
+}
+.btns .edit {
+  margin-bottom: 5px;
+}
+.clear-blogs:hover {
+  background-color: rgb(227, 145, 86);
+}
+.clear-blogs {
+  width: 100%;
+  background-color: chocolate;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 15px;
+  border-radius: 12px;
+  color: white;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
